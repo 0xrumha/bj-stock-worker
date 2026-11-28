@@ -1,0 +1,16 @@
+# Live state and secrets — never commit these.
+.env
+.env.*
+*.env
+.supabase-key
+*.lock
+*.pid
+*.log
+__pycache__/
+*.pyc
+optimus-catalog-live.json
+optimus_sync_state.json
+optimus_history.jsonl
+wa_new_products_check.json
+.next/
+node_modules/
